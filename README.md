@@ -177,6 +177,9 @@ The retrieved chunks are inserted into a prompt with the user's question. Llama 
 
 ## Regenerate the sample PDF
 
+![Uploading Screenshot from 2026-12-17 16-48-31.png…]()
+
+
 The PDF is already included in the project. To regenerate it after editing the content in `create_dummy_pdf.py`, install the requirements and run:
 
 ```bash
